@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "files": {
+    ".github/actions/contract-test/action.yml": "3d05f042d7e266b60ce107572611a35eaee0420286925d154a4374b6ed09f755",
+    ".github/workflows/contract-regression.yml": "162a19b7ce91e116b11a30a081077e271ee60b1b9856415bfea72e91b1434a57",
+    ".github/workflows/dotnet-contract.yml": "7172b203a8433ed021f3f347fe4f73ffee684a869fdf5334693d80a0209a5055",
+    "tools/contract-test/.gitignore": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+    "tools/contract-test/adapters/dotnet/ContractAdapter.csproj": "2f07b320cc144f48f818a461e4e4dbcddfc1054162e73b8e5d38aa9c29040850",
+    "tools/contract-test/adapters/dotnet/Program.cs": "a19b380cdd1da69f80730aa09d65a628809f435c0cdbbe0a80866d4558913c1c",
+    "tools/contract-test/lib/failure_reporter.cjs": "63f984edfe22a417abeee070d90ffc091c0a976bdfc36b20e09f3f835764f34e",
+    "tools/contract-test/lib/graphql.cjs": "0dbfa98c0e5a700d4f07ffa8da6dcaba0759740185ac5fced648d9f95c5a3f86",
+    "tools/contract-test/lib/runner.cjs": "57bf73446fdd845b654da97033c91a98a89300b3c28c7a7cc3ff31735e09c0f7",
+    "tools/contract-test/lib/test_runner.cjs": "dc4b99241dd4df2ab4d02d0d78d424f49971a82807138498d110bd4778bd85d5",
+    "tools/contract-test/package-lock.json": "9aa1e868644c4f2a8b6303ab21913932353f61d07b3fb375d9a8545811bdf7d3",
+    "tools/contract-test/package.json": "d62b390d39296b54fed5eca0077a863a3c609d8aa167a04502b17ea63d5e7467",
+    "tools/contract-test/README.md": "1b8c571b34de780543ff0da51f5768bc9d61d7fc5a2db06ffd093b875761e04b"
+  }
+}
